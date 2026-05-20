@@ -2,7 +2,8 @@
 
 describe("Basic Tests", () => {
   beforeEach("Visit this website", () => {
-    cy.visit("https://parabank.parasoft.com/");
+    // cy.visit("https://parabank.parasoft.com/");
+    cy.visit("/");
   });
   afterEach("Indicate test completion", () => {
     cy.log("THe test is finished");
